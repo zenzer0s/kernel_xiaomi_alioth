@@ -26,10 +26,10 @@ jobs:
         gcc-aarch64-linux-gnu gcc-arm-linux-gnueabi libncurses6 libncurses-dev libssl-dev
 
     - name: Grant Execution Rights
-      run: chmod +x build.sh
+      run: chmod +x kmake.sh
 
     - name: Run Build Script
-      run: ./build.sh
+      run: ./kmake.sh
       env:
         ZIP_NAME: ${{ inputs.custom_name }}
 
